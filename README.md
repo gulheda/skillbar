@@ -11,8 +11,8 @@ I installed a dozen Claude Code skill packs in one afternoon and then could not 
 ## What it does
 
 - **Search by intent, not by name.** Type "bug", "launch", "paper" or "ship" and it shows the situation and the skills that fit it.
-- **"What should I do?" playbooks.** 14 everyday situations (starting a project, something broke, about to ship, writing a thesis) with the skills to use in order.
-- **92 skills and tools, explained.** What each one does, when to reach for it, the exact command, an example prompt and the gotchas.
+- **"What should I do?" playbooks.** 16 everyday situations (starting a project, something broke, about to ship, writing a thesis) with the skills to use in order.
+- **109 skills and tools, explained.** What each one does, when to reach for it, the exact command, an example prompt and the gotchas.
 - **Copy and paste into Claude Code.** Enter or ⌘C copies the command. Recent and starred skills stay at the top.
 - **Lives on your desktop.** Sits behind your windows like a widget, stays put when you show the desktop, remembers where you placed it. Click away and it shrinks to a single search bar.
 - **Keyboard first.** Alt+Shift+Space from anywhere, ↑↓ to move, ↵ to open, Esc to go back. Light and dark mode follow the system.
@@ -94,6 +94,23 @@ These are the packs the catalog covers. Each one is someone else's work; Skillba
 | [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | Literature review, outlines, citation checks, referee-style review | `claude plugin marketplace add Imbad0202/academic-research-skills`<br>`claude plugin install academic-research-skills@academic-research-skills` |
 | [Obsidian skills](https://github.com/kepano/obsidian-skills) | Obsidian Markdown, Bases, Canvas, clean web clipping | `claude plugin marketplace add kepano/obsidian-skills`<br>`claude plugin install obsidian@obsidian-skills` |
 | [Video2Prompt](https://github.com/Zulelee/Video2Prompt) | Screen recording → implementation prompt | `git clone https://github.com/Zulelee/Video2Prompt && cd Video2Prompt && pip install -e .` |
+| [Unslop](https://github.com/heydamir/unslop) | Reworks AI-looking UI into something with its own character | `claude plugin marketplace add heydamir/unslop`<br>`claude plugin install unslop@heydamir` |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Design audit, critique and polish commands | `claude plugin marketplace add pbakaus/impeccable`<br>`claude plugin install impeccable@impeccable` |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Style, palette and font pairing suggestions | `claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill`<br>`claude plugin install ui-ux-pro-max@ui-ux-pro-max-skill` |
+| [Hallmark](https://github.com/nutlope/hallmark) | Landing pages that do not repeat the same layout | `npx skills add nutlope/hallmark -g -a claude-code -y` |
+| [scroll-craft](https://github.com/nateherkai/scroll-craft) | Scroll-driven landing pages that check themselves | `/plugin marketplace add nateherkai/scroll-craft`<br>`/plugin install nateherk-design` |
+| [Vercel agent skills](https://github.com/vercel-labs/agent-skills) | `web-design-guidelines` review | `npx skills add vercel-labs/agent-skills --skill web-design-guidelines -g -a claude-code -y` |
+| [GSAP skills](https://github.com/greensock/gsap-skills) | Official GreenSock animation skills, ScrollTrigger included | `claude plugin marketplace add greensock/gsap-skills`<br>`claude plugin install gsap-skills@gsap-skills` |
+| [Three.js skills](https://github.com/CloudAI-X/threejs-skills) | 13 skills for 3D scenes in the browser | `npx skills add CloudAI-X/threejs-skills -g -a claude-code -y` |
+| [Motion design](https://github.com/LottieFiles/motion-design-skill) | Timing, easing and choreography principles | `npx skills add LottieFiles/motion-design-skill -g -a claude-code -y` |
+| [Anthropic skills](https://github.com/anthropics/skills) | `canvas-design` for posters and covers | `npx skills add anthropics/skills --skill canvas-design -g -a claude-code -y` |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editing: cut, crop, subtitles, export | `claude plugin marketplace add kajisho5/ffmpeg-skill`<br>`claude plugin install ffmpeg-skill@ffmpeg-skill` |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | Build videos in HTML, render to MP4 | `npx -y skills add heygen-com/hyperframes --skill hyperframes hyperframes-cli hyperframes-registry media-use -g -a claude-code -y` |
+| [video-lens](https://github.com/kar2phi/video-lens) | YouTube video → summary report | `npx skills add kar2phi/video-lens --skill video-lens -g -a claude-code -y` |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) | Keeps Claude's code short and simple | `/plugin marketplace add DietrichGebert/ponytail`<br>`/plugin install ponytail@ponytail` |
+| [Caveman](https://github.com/JuliusBrussee/caveman) | Very short answers, fewer tokens | `npx skills add JuliusBrussee/caveman --skill caveman -g -a claude-code -y` |
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | A real browser for Claude Code | `npm install -g agent-browser && agent-browser install`<br>`npx skills add vercel-labs/agent-browser -g -a claude-code -y` |
+| [find-skills](https://github.com/vercel-labs/skills) | Search public skills by what you want to do | `npx skills add vercel-labs/skills --skill find-skills -g -a claude-code -y` |
 
 The app also carries a few guides: a five-point security checklist before you ship, how to set up a `DESIGN.md`, how to use Claude with an Obsidian vault, and a short list of tools I looked at and decided not to install (and why).
 
